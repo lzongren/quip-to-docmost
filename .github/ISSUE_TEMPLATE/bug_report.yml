@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a problem with extraction, loading, conversion, or the CLI.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. Please remove tokens, private workspace URLs, and exported Quip content before sharing logs or examples.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the failure and what you expected instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Migration phase
+      options:
+        - doctor
+        - tree
+        - extract
+        - load
+        - migrate
+        - conversion/output quality
+        - not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: quip-to-docmost version or commit
+      placeholder: "0.1.0 or git SHA"
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "python --version"
+  - type: input
+    id: docmost
+    attributes:
+      label: Docmost version
+      placeholder: "Example: v0.90.x"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs or traceback
+      render: text
+      description: Remove secrets, cookies, tokens, private URLs, and document contents.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Anything else that would help reproduce the issue.

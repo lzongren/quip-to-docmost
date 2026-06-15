@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Tooling caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.log
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Migration output (your exported Quip data — never commit this)
+export/
+*.export/
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Claude Code local state
+.claude/
